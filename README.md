@@ -1,4 +1,6 @@
-# Simran's Pixel World
+# Simran Tupe
+Portfolio:
+Visit: https://autoprofile.vercel.app/ 
 
 Interactive Minecraft-inspired 3D voxel portfolio built with React, TypeScript, Vite, Three.js, React Three Fiber, `@react-three/drei`, Zustand, and Tailwind CSS.
 
